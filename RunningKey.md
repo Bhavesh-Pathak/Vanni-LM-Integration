@@ -24,4 +24,7 @@ python main.py
 
 
 Running Vector Stores
-uvicorn app:app --reload --port 8000
+uvicorn app:app --reload --port 8001
+
+
+ vijay/Scripts/activate
